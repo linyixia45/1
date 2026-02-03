@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">智能记账</string>
+    <string name="accessibility_service_label">智能记账助手</string>
+    <string name="accessibility_service_description">开启后，本应用将提供以下功能：\n1. 自动识别微信支付详情页面，实现精准自动记账\n2. 自动跳过其他应用的开屏广告\n\n需要监听屏幕内容变化，请放心使用，我们不会收集任何隐私数据。</string>
+</resources>
